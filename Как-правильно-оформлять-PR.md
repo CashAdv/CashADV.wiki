@@ -1,5 +1,5 @@
 Начались первые пуллреквесты и пора обговорить бест практесес в этом направлении.
-### # 1. задачи, ветки и пуллреквесты можно и нужно связать с друг другом.  
+### # 1. Задачи, ветки и пуллреквесты можно и нужно связать с друг другом.  
 Сейчас мы пользуемся гитхабом, в нем правила такие:  
 https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-a-branch-for-an-issue  
 https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue  
